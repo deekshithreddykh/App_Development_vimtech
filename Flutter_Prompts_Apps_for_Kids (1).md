@@ -28,7 +28,7 @@ One standalone prompt per page. Give each team only its own page.
 24. MY DAILY MISSION
 25. SIGN & LEARN KIDS
 
-Each prompt below is in its own box. Use the copy button on the box to copy just that prompt.
+ 
 
 ---
 
